@@ -1,4 +1,4 @@
-# Copilot / Agent Project Instructions
+# claude / Agent Project Instructions
 
 Follow these instructions for all work in this repository.
 
@@ -12,7 +12,7 @@ Follow these instructions for all work in this repository.
 - Do not claim tests, builds, scans, or deployments succeeded unless actually executed.
 
 ## Engineering quality
-- Apply the relevant skill in `.github/skills/` for the task.
+- Apply the relevant skill in `.claude/skills/` for the task.
 - Consider security, correctness, performance, maintainability, observability, and operational impact.
 - Add or update tests for behavior changes and bug fixes.
 - Update documentation when behavior, API contracts, configuration, or deployment steps change.
