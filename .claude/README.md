@@ -3,19 +3,17 @@
 This pack contains 12 reusable Agent Skills and a sample repository-wide instruction file.
 
 ## Contents
-- `.github/skills/*/SKILL.md` — individual skills
-- `.github/copilot-instructions.md` — global repository instructions
+- `.claude/skills/*/SKILL.md` — individual skills
+- `.claude/instructions.md` — global repository instructions
 
 ## Installation
-Copy the `.github/skills/` directory into the root of your repository.
-Copy `copilot-instructions.md` to `.github/copilot-instructions.md` (or merge it with your existing file).
 
 The resulting layout should be:
 
 ```text
 your-project/
-└── .github/
-    ├── copilot-instructions.md
+└── .claude/
+    ├── instructions.md
     └── skills/
         ├── architecture-technical-design/SKILL.md
         ├── python-development/SKILL.md
